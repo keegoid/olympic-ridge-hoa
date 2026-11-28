@@ -26,7 +26,7 @@ hideMeta: true
 
 The 2026 budget supplied by J&M Management as ratified sets the **annual assessment at $1,000 per home** across **144 lots**, for **$144,000 in budgeted assessment income**.
 
-2027 amounts are coming soon. Hover over an underlined 2026 figure, or tap or select it with Enter, for a brief explanation. Press Escape or tap elsewhere to dismiss.
+2027 amounts are coming soon. Hover over an underlined figure, or tap or select it with Enter, for a brief explanation. Press Escape or tap elsewhere to dismiss.
 
 ### Annual assessment per home
 
@@ -58,7 +58,7 @@ These amounts are included in the categories above, not additional charges.
 | --- | ---: | ---: | ---: |
 | Landscaping | $36,260.76 | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-10" aria-describedby="budget-note-10" aria-label="2026 Landscaping: $36,294.12; explanation">$36,294.12</button><span id="budget-note-10" class="budget-explanation" role="note" hidden>The annual allowance is nearly unchanged, increasing only $33.36.</span></span> | |
 | Snow removal | $2,000.00 | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-11" aria-describedby="budget-note-11" aria-label="2026 Snow removal: $7,000.00; explanation">$7,000.00</button><span id="budget-note-11" class="budget-explanation" role="note" hidden>The allowance rises $5,000; the basis for the increase awaits confirmation.</span></span> | |
-| Irrigation water | $7,336.44 | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-12" aria-describedby="budget-note-12" aria-label="2026 Irrigation water: $22,717.09; explanation">$22,717.09</button><span id="budget-note-12" class="budget-explanation" role="note" hidden>The 2026 allowance matches the annualized January–October 2025 water expense.</span></span> | |
+| Irrigation water | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-13" aria-describedby="budget-note-13" aria-label="2025 Irrigation water: $7,336.44; explanation">$7,336.44</button><span id="budget-note-13" class="budget-explanation" role="note" hidden>The HOA budgeted $7,336.44 for irrigation in 2025 but spent $21,137.65 on water. The 2026 budget matches a full-year estimate based on January–October 2025 water costs.</span></span> | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-12" aria-describedby="budget-note-12" aria-label="2026 Irrigation water: $22,717.09; explanation">$22,717.09</button><span id="budget-note-12" class="budget-explanation" role="note" hidden>The 2026 allowance matches the annualized January–October 2025 water expense.</span></span> | |
 
 **Administration** covers management, insurance, communications, tax return/audit, filings, contingency and reserve-study costs. **Utilities** include irrigation water and annual backflow testing; the 2025 budget also included electricity. **Common-area maintenance** covers landscaping, irrigation and common-area repairs, storm-pond/drain work and snow removal.
 
