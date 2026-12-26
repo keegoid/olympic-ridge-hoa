@@ -77,6 +77,7 @@ outputs:
     - JSON
 
 params:
+  show2027RenewalNotice: true
   # General site parameters
   env: "production"
   description: "Official Website for the Olympic Ridge Homeowners Association in Belfair, WA"

@@ -4,61 +4,49 @@ date: 2026-08-02
 draft: false
 description: "Olympic Ridge HOA assessment amounts, billing, payment methods, and who to contact about your account."
 hideMeta: true
-cover:
-    image: "townhomes-dusk.jpg"
-    alt: "Olympic Ridge townhomes and parking areas at dusk with the sun setting over Hood Canal"
+images: ["townhomes-dusk.jpg"]
 ---
 
-"Where do I pay my HOA dues?" is one of the most common questions in the community. This page collects the answer in one place.
+**2027 annual assessment: $1,000 per home.** The Board voted to keep dues at the 2026 level. Use your invoice or approved plan for your payment dates.
 
-<!--
-BOARD TODO before this page is fully complete — confirm with J&M Management (Rachelle) and fill in:
-  1. The owner payment portal URL, if J&M provides one.
-  2. The remittance address for payment by check, and how to note the account/lot number.
-  3. Which payment methods carry a processing fee, and which method is the no-charge method
-     required by RCW 64.90.480.
-  4. Whether autopay / recurring ACH is available and how to enroll.
-  5. J&M Management's direct phone number and email for owner billing questions.
-  6. The due date(s) — annual, semi-annual, or quarterly — and any late fee schedule.
-Replace the "Confirming the details" callout below once these are known.
--->
+## Renew your payment plan for 2027
 
-## What You Owe
+**Annual installment plans do not renew automatically.** If you paid in installments in 2026, call J&M Management at [253-848-1947](tel:+12538481947) now. Ask to renew for 2027 unless your written agreement already covers the new year.
+
+1. Ask what you need to submit and what to pay while your request is pending.
+2. Get confirmation of approval, installment amounts and due dates in writing. Scheduling AutoPay alone does not renew a plan.
+3. Follow your invoice or approved schedule. **Do not assume there is a grace period.** If you are missing a bill, need a new plan or may miss a payment, call before the due date.
+
+## Mail a check without a processing fee
+
+Make your check payable to **Olympic Ridge HOA**. Write the **customer ID from your statement** on the memo line and mail it to the payment address below.
 
 <div class="content-callout">
-  <strong>2026 annual assessment: $1,000 per home</strong> — about $83 a month.
-  This was set in the 2026 budget approved at the January 16, 2026 community meeting, an increase of
-  $60 per year ($5 per month) from the previous $940 to cover rising utility and maintenance costs.
+  <strong>Olympic Ridge HOA</strong><br>
+  PO Box 95693<br>
+  Las Vegas, NV 89193-5693
 </div>
 
-Assessments are what fund everything the Association is responsible for — snow plowing, the roads, sidewalks, and streetlights the county does not maintain, groundskeeping of the common areas, insurance, common-area repairs, and the reserve fund that pays to replace those assets as they wear out. There is more on where the money goes on the [welcome page](/welcome/) and in the published [meeting summaries](/minutes/).
+Allow **two weeks for processing**, plus mailing time. If your due date is closer, call J&M now to discuss timing. Check the address against your current invoice and call J&M if anything differs.
 
-## Who Bills You
+## Is the new payment portal legitimate?
 
-Billing and payment processing are handled by the Association's property management company, **J&M Management**, not by the Board directly. J&M issues owner invoices and statements and maintains the account records.
+**Yes.** Western Alliance Bank handles online payments. If you used Zego, the new name on your invoice may look unfamiliar. The [bank payment page](https://pay.allianceassociationbank.com/Home) redirects to **pay.westernalliancebank.com**. Use your statement to identify your account and review any processing fee before submitting.
 
-If you did not receive an invoice or statement, the most likely cause is an out-of-date mailing address on file. Contact J&M Management to confirm you are on the correct mailing list, and consider [signing up for electronic notices](/email-consent/) so future statements reach you reliably.
+J&M is switching to **Vantaca** on **January 1, 2027**. Vantaca is the owner portal where you can pay, check your ledger and ask management questions. J&M plans to email login instructions before launch. Once it opens, sign in through J&M’s instructions and choose payments.
 
-<div class="content-callout">
-  <strong>Confirming the details:</strong>
-  the Board is confirming the current payment portal link, remittance address, and available payment
-  methods with J&amp;M Management and will publish them here. In the meantime,
-  <a href="/contact/">contact the Board</a> and we will connect you with the right person at J&amp;M.
-</div>
+- **A January balance of $0 may be temporary.** Moving account history can take 20–30 days. Keep paying according to your invoice or approved plan and save receipts.
+- **Already using AutoPay or bank bill pay?** Check the next scheduled payment, amount and destination before setting up another payment. Ask J&M to verify anything unclear so you avoid missed or duplicate payments.
+- **Missing or suspicious email?** Call [J&M at 253-848-1947](tel:+12538481947) to verify the message and your email address before entering credentials. Never email bank details or passwords.
 
-## Your Rights on Payment
+## Missing a bill or falling behind?
 
-Washington's Uniform Common Interest Ownership Act applies to Olympic Ridge. Under [RCW 64.90.480](https://app.leg.wa.gov/rcw/default.aspx?cite=64.90.480), the Association must make at least one method of paying assessments available to owners **at no charge**, or treat the cost of that method as a common expense. If every payment option presented to you carries a fee, ask — one of them should not.
+Call J&M at [253-848-1947](tel:+12538481947) to check your mailing address, request a current statement and discuss payment arrangements. You can also [sign up for electronic notices](/email-consent/). Keep individual account details in private correspondence with management. The Board keeps account matters confidential and omits them from public meeting summaries.
 
-You are also entitled to a statement of your account. Budget materials generally include assessment amounts and due dates, reserve contributions, and reserve study status. See the [Washington compliance notes](/wa-compliance/#budgets-assessments--payments) for what to expect on budgets, assessments, and payments.
+Unpaid assessments can result in a [lien on your home](https://app.leg.wa.gov/RCW/default.aspx?cite=64.90.485). If you are already behind, ask J&M for the balance, any added charges and the next steps now.
 
-## If You Have Fallen Behind
+## Your right to a no-fee payment option
 
-Contact J&M Management or the Board before it escalates. Payment arrangements are routinely used and are a normal part of how associations handle this — several accounts in the community are already on them. Unpaid assessments accrue and can eventually become a lien against the property, which is worse for everyone than a conversation now.
+[Washington law, RCW 64.90.480(10)](https://app.leg.wa.gov/RCW/default.aspx?cite=64.90.480), requires at least one payment method with no charge to the owner or with the cost shared as a common expense. If you only see paid options online, use the check instructions above or contact J&M.
 
-Individual account details are confidential and are never discussed in the public portion of a board meeting or included in published meeting summaries.
-
-<div class="action-row">
-  <a class="button button-primary" href="/contact/">Contact the Board</a>
-  <a class="button button-secondary" href="/documents/">View Official Documents</a>
-</div>
+[See the budget and reserves](/budget-reserves/) or [contact the Board](/contact/) for help reaching management.
