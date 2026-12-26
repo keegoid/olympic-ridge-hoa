@@ -3,13 +3,15 @@
 {{- $minutes := where site.RegularPages "Section" "minutes" -}}
 {{- $safetyNotice := site.Params.homeSafetyNotice -}}
 
+{{- if site.Params.show2027RenewalNotice }}
 <aside class="dues-notice" aria-labelledby="renewal-title">
   <div>
     <h2 id="renewal-title">2027 dues · Renew your payment plan now</h2>
     <p>Annual plans expire. Contact J&amp;M before your due date to avoid late fees, even if you use AutoPay.</p>
   </div>
-  <a href="{{ "/dues-payment/" | relURL }}">Renewal steps, portal &amp; no-fee checks →</a>
+  <a href="{{ "/dues-payment/" | relURL }}">Renewal steps, portal &amp; no-fee checks</a>
 </aside>
+{{- end }}
 
 <section class="home-hero" aria-labelledby="home-hero-title">
   <div class="home-hero__image" aria-hidden="true"></div>

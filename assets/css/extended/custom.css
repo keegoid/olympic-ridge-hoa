@@ -1140,3 +1140,12 @@ button#theme-toggle:hover,
 .dues-notice a:is(:hover, :focus-visible) {
     text-decoration: underline;
 }
+
+.dues-notice :is(h2, p) {
+    color: inherit;
+}
+
+.dues-notice a:focus-visible {
+    outline: 3px solid #164236;
+    outline-offset: 4px;
+}
