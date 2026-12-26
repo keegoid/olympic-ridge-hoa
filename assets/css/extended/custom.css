@@ -1108,3 +1108,35 @@ button#theme-toggle:hover,
         margin-inline-start: 0;
     }
 }
+
+.dues-notice {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px 32px;
+    padding: 20px var(--gap);
+    background: #fff1ca;
+    color: #16392f;
+    border-bottom: 4px solid var(--or-gold);
+    font-size: 16px;
+    line-height: 1.45;
+}
+
+.dues-notice h2 {
+    font-size: clamp(20px, 2vw, 26px);
+    margin-bottom: 4px;
+}
+
+.dues-notice a {
+    background: #164236;
+    color: white;
+    padding: 12px 16px;
+    border-radius: var(--radius);
+    font-weight: 700;
+    text-align: center;
+}
+
+.dues-notice a:is(:hover, :focus-visible) {
+    text-decoration: underline;
+}
