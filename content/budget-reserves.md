@@ -1,7 +1,7 @@
 ---
 title: "Budget & Reserves"
 date: 2026-11-15
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 draft: false
 description: "Compare Olympic Ridge HOA's annual budgets, assessments, and reserve contributions."
 hideMeta: true
@@ -22,6 +22,8 @@ hideMeta: true
 .budget-explanation[hidden] { display: none; }
 @media print { .budget-explanation { display: none !important; } .budget-note button { border: 0; padding: 0; } .budget-note button::after { content: ""; } }
 </style>
+
+**The 2027 budget has not been ratified yet.** The date of the homeowners' ratification meeting is to be determined.
 
 ## Compare annual budgets
 
@@ -82,7 +84,7 @@ The 2027 budget counts the certificate of deposit (CD) toward existing reserves,
 - **Earlier budgets.** J&M supplied the 2025 file labeled “APPROVED” and the 2026 file labeled “RATIFIED.” The [January 16 meeting summary](/minutes/20260116-hoa-community-meeting/) reports 2026 budget approval; J&M also confirmed ratification in its February 9, 2026 email. Keegan confirmed no assessment increase in 2025; the first increase was in 2026.
 - **How to read the figures:** Table amounts are annual budgets, not actual spending, deposits or current balances. The irrigation explanation compares the 2026 budget with actual spending from the October 2025 profit-and-loss report: January–October water expense of $18,930.91, annualized over 12 months, rounds to $22,717.09. This numerical match does not establish why the budget preparer chose that allowance. Operating subtotal equals the three operating categories; total allocation adds reserves. Selected cost drivers are included above.
 - **Reserve information:** The June 2026 report was sent to the board on June 15. Current reserve cash and actual transfers await reconciled financial records. The report and its projections are not reproduced pending public-distribution permission. Owner balances, delinquencies and bank-account details are excluded.
-- **Last updated** December 30, 2026. We aim to review this page quarterly, with the next review planned for February 2027.
+- **Last updated** December 31, 2026. We aim to review this page quarterly, with the next review planned for February 2027.
 
 <script>
 (() => {
