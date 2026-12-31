@@ -25,22 +25,20 @@ hideMeta: true
 
 ## Compare annual budgets
 
-**2027 budget status.** Three of five Board members emailed their approval of the revised budget on December 30, 2026. Homeowner ratification has not been confirmed.
-
-The revised budget keeps **annual dues at $1,000 per home.** Across 144 lots, that amounts to $144,000 in annual assessment income. [See payment options and deadlines](/dues-payment/).
+The 2027 budget keeps **annual dues at $1,000 per home.** Across 144 lots, that amounts to $144,000 in annual assessment income. [See payment options and deadlines](/dues-payment/).
 
 Hover over an underlined figure, or tap or select it with Enter, for a brief explanation. Press Escape or tap elsewhere to dismiss.
 
 ### Annual assessment per home
 
-| Assessment | 2025 | 2026 | 2027 (revised) |
+| Assessment | 2025 | 2026 | 2027 |
 | --- | ---: | ---: | ---: |
 | Annual amount | $940.00 | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-0" aria-describedby="budget-note-0" aria-label="2026 Annual amount: $1,000.00; explanation">$1,000.00</button><span id="budget-note-0" class="budget-explanation" role="note" hidden>The annual assessment rose $60 per home, from $940 to $1,000.</span></span> | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-14" aria-describedby="budget-note-14" aria-label="2027 Annual amount: $1,000.00; explanation">$1,000.00</button><span id="budget-note-14" class="budget-explanation" role="note" hidden>Annual dues stay at the 2026 level of $1,000 per home.</span></span> |
 | Change from prior year | $0.00 (0%) | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-1" aria-describedby="budget-note-1" aria-label="2026 Change from prior year: +$60.00 (+6.4%); explanation">+$60.00 (+6.4%)</button><span id="budget-note-1" class="budget-explanation" role="note" hidden>The first increase was in 2026; the 2025 assessment was unchanged.</span></span> | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-15" aria-describedby="budget-note-15" aria-label="2027 Change from prior year: $0.00 (0%); explanation">$0.00 (0%)</button><span id="budget-note-15" class="budget-explanation" role="note" hidden>There is no change from 2026.</span></span> |
 
 ### Budget allocation by year
 
-| Annual budget | 2025 | 2026 | 2027 (revised) |
+| Annual budget | 2025 | 2026 | 2027 |
 | --- | ---: | ---: | ---: |
 | Assessment income | $135,360.00 | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-2" aria-describedby="budget-note-2" aria-label="2026 Assessment income: $144,000.00; explanation">$144,000.00</button><span id="budget-note-2" class="budget-explanation" role="note" hidden>An extra $60 across 144 lots adds $8,640 in budgeted income.</span></span> | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-16" aria-describedby="budget-note-16" aria-label="2027 Assessment income: $144,000.00; explanation">$144,000.00</button><span id="budget-note-16" class="budget-explanation" role="note" hidden>At $1,000 per lot, 144 lots generate $144,000 in budgeted assessments.</span></span> |
 | Administration | $25,688.80 | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-3" aria-describedby="budget-note-3" aria-label="2026 Administration: $38,462.79; explanation">$38,462.79</button><span id="budget-note-3" class="budget-explanation" role="note" hidden>The $12,034.19 contingency accounts for most of the $12,773.99 increase; its purpose awaits confirmation.</span></span> | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-17" aria-describedby="budget-note-17" aria-label="2027 Administration: $45,976.79; explanation">$45,976.79</button><span id="budget-note-17" class="budget-explanation" role="note" hidden>Administration rises $7,514. The budget includes $14,400 for uncollectible dues and $3,151.19 for property taxes. It lists no separate contingency.</span></span> |
@@ -59,7 +57,7 @@ Operating expenses rise **$13,996.91** from 2026, while assessment income stays 
 
 These amounts are included in the categories above, not additional charges.
 
-| Budget item | 2025 | 2026 | 2027 (revised) |
+| Budget item | 2025 | 2026 | 2027 |
 | --- | ---: | ---: | ---: |
 | Landscaping | $36,260.76 | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-10" aria-describedby="budget-note-10" aria-label="2026 Landscaping: $36,294.12; explanation">$36,294.12</button><span id="budget-note-10" class="budget-explanation" role="note" hidden>The annual allowance is nearly unchanged, increasing only $33.36.</span></span> | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-24" aria-describedby="budget-note-24" aria-label="2027 Landscaping: $36,294.12; explanation">$36,294.12</button><span id="budget-note-24" class="budget-explanation" role="note" hidden>The landscaping allowance is unchanged from 2026.</span></span> |
 | Snow removal | $2,000.00 | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-11" aria-describedby="budget-note-11" aria-label="2026 Snow removal: $7,000.00; explanation">$7,000.00</button><span id="budget-note-11" class="budget-explanation" role="note" hidden>The allowance rises $5,000; the basis for the increase awaits confirmation.</span></span> | <span class="budget-note"><button type="button" aria-expanded="false" aria-controls="budget-note-25" aria-describedby="budget-note-25" aria-label="2027 Snow removal: $7,000.00; explanation">$7,000.00</button><span id="budget-note-25" class="budget-explanation" role="note" hidden>The snow removal allowance is unchanged from 2026.</span></span> |
@@ -71,7 +69,7 @@ These amounts are included in the categories above, not additional charges.
 
 Reserves set money aside for future major repairs and replacements, separate from regular operating expenses. The 2025 and 2026 budgets refer to the December 2022 reserve study. The 2027 budget uses the June 2026 study’s recommended annual contribution of **$54,448**.
 
-The revised budget counts the certificate of deposit (CD) toward existing reserves, as [the Board voted on December 26](/minutes/20261226-open-board-meeting/). The CD is already part of the reserve balance. The budget does not list the CD as a source of income to cover the 2027 shortfall.
+The 2027 budget counts the certificate of deposit (CD) toward existing reserves, as [the Board voted on December 26](/minutes/20261226-open-board-meeting/). The CD is already part of the reserve balance. The budget does not list the CD as a source of income to cover the 2027 shortfall.
 
 <div class="action-row">
 <a class="button button-primary" href="/dues-payment/">Paying your dues</a>
@@ -80,7 +78,7 @@ The revised budget counts the certificate of deposit (CD) toward existing reserv
 
 ## Sources and notes
 
-- **2027 budget.** The figures come from J&M Management’s revised 2027 budget. The 2027 column shows the revision that received three email approvals. Homeowner ratification remains unconfirmed.
+- **2027 budget.** J&M Management supplied the 2027 budget figures.
 - **Earlier budgets.** J&M supplied the 2025 file labeled “APPROVED” and the 2026 file labeled “RATIFIED.” The [January 16 meeting summary](/minutes/20260116-hoa-community-meeting/) reports 2026 budget approval; J&M also confirmed ratification in its February 9, 2026 email. Keegan confirmed no assessment increase in 2025; the first increase was in 2026.
 - **How to read the figures:** Table amounts are annual budgets, not actual spending, deposits or current balances. The irrigation explanation compares the 2026 budget with actual spending from the October 2025 profit-and-loss report: January–October water expense of $18,930.91, annualized over 12 months, rounds to $22,717.09. This numerical match does not establish why the budget preparer chose that allowance. Operating subtotal equals the three operating categories; total allocation adds reserves. Selected cost drivers are included above.
 - **Reserve information:** The June 2026 report was sent to the board on June 15. Current reserve cash and actual transfers await reconciled financial records. The report and its projections are not reproduced pending public-distribution permission. Owner balances, delinquencies and bank-account details are excluded.
