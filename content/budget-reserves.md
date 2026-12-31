@@ -27,7 +27,7 @@ hideMeta: true
 
 ## Compare annual budgets
 
-The 2027 budget keeps **annual dues at $1,000 per home.** Across 144 lots, that amounts to $144,000 in annual assessment income. [See payment options and deadlines](/dues-payment/).
+The proposed 2027 budget would keep **annual dues at $1,000 per home.** Across 144 lots, that amounts to $144,000 in annual assessment income. [See payment options and deadlines](/dues-payment/).
 
 Hover over an underlined figure, or tap or select it with Enter, for a brief explanation. Press Escape or tap elsewhere to dismiss.
 
